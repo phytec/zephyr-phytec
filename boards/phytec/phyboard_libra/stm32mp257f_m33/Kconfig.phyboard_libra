@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 PHYTEC Messtechnik GmbH
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_PHYBOARD_LIBRA
+	select SOC_STM32MP257FXX_M33 if BOARD_PHYBOARD_LIBRA_STM32MP257FXX_M33
